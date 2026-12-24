@@ -1,5 +1,5 @@
 {
-  "name": "groundly-website",
+  "name": "groundly-web",
   "private": true,
   "type": "module",
   "imports": {
