@@ -20,8 +20,11 @@ export function serve(folder: string, { prefix = "", maxAge = 0 } = {}) {
           .map((entry) => relative(folder, join(entry.parentPath, entry.name))),
       );
       const found = name !== undefined && files.has(name);
-      const headers = maxAge ? { "Cache-Control": `max-age=${maxAge}` } : undefined;
       const file = found ? name : files.has("404.html") ? "404.html" : undefined;
+      const headers = new Headers();
+      if (maxAge) headers.set("Cache-Control", `max-age=${maxAge}`);
+      // Without the charset Bun adds: some hosts send none, so a page has to name its own.
+      if (file) headers.set("Content-Type", Bun.file(file).type.replace(/;.*/, ""));
       return new Response(file && Bun.file(join(folder, file)), {
         status: found ? 200 : 404,
         headers,

@@ -19,7 +19,7 @@ bun run build:test
 bun run test:browser
 ```
 
-Bun formats, lints and runs the tests. It doesn't check types inside Svelte components yet, so `typecheck` uses `svelte-check` for those.
+Bun formats, lints and runs the tests. It doesn't check types inside Svelte components yet, so `typecheck` uses `svelte-check` for those, and it lints them only while `oxlint` is installed.
 
 | Folder                 | What it holds                                                                                                                                                                                                                                                                                                                                                                                            |
 | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

@@ -11,7 +11,9 @@ svelte = true
 ignorePatterns = ["/static/", "/recorded/*.json", "/docs/"]
 
 [lint]
+plugins = ["import"]
 ignorePatterns = ["/static/"]
 
 [lint.rules]
 "import/no-cycle" = "error"
+"no-empty-pattern" = "off" # Playwright wants `{}` from a fixture that uses no other

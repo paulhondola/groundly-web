@@ -72,6 +72,7 @@ test("a first visit starts scattered", async ({ recorded, site, finished }) => {
   const centre = middle(shape);
   const reach = (dots: Dot[]) => Math.max(...dots.map((dot) => distance(dot, centre)));
   const latest = await recorded.evaluate(() => window.latest!);
+  expect(latest).toHaveLength(3000);
   expect(reach(latest)).toBeLessThan(reach(shape) + 10);
 });
 
