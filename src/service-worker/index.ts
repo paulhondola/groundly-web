@@ -6,7 +6,7 @@ import { self } from "$app/service-worker";
 
 import { PAGES } from "#lib/pages.ts";
 
-const OURS = "groundly-site-"; // other sites share this one's origin, and its caches
+const OURS = "groundly-web-"; // other sites share this one's origin, and its caches
 const COPY = OURS + version;
 const UNSEEN = ["share.png", "llms.txt", "sitemap.xml"]; // only crawlers and agents read these
 

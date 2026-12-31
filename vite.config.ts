@@ -31,6 +31,7 @@ export default defineConfig(({ mode }) => ({
       paths: { base: (loadEnv(mode, ".", "BASE_").BASE_PATH ?? "") as "" | `/${string}` },
     }),
   ],
+  test: { include: ["src/**/*.test.ts"] },
   lint: {
     plugins: ["import"],
     rules: { "import/no-cycle": "error" },

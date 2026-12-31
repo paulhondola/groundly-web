@@ -2,7 +2,7 @@ import { afterEach, beforeEach, expect, test, vi } from "vite-plus/test";
 
 import { drop, keep, take } from "./handover.ts";
 
-// Whether a page may have the saved dots is decided in src/app.html: tests/web/test_arrival.py covers that.
+// Whether a page may have the saved dots is decided in src/app.html: tests/test_arrival.py covers that.
 const spots = { t: 3.5, dots: [10.04, 20.26, 1.234, 0.5004, -5, 900, 2, 1] };
 const rounded = { t: 3.5, dots: [10, 20.3, 1.23, 0.5, -5, 900, 2, 1] };
 

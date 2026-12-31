@@ -8,13 +8,7 @@ requires-python = ">=3.11"
 package = false
 
 [dependency-groups]
-dev = [
-    "playwright>=1.66",
-    "pytest>=8",
-    "pytest-asyncio>=0.23",
-    "pytest-xdist>=3.9",
-    "ruff>=0.5",
-]
+dev = ["playwright>=1.66", "pytest>=8", "pytest-asyncio>=0.23", "pytest-xdist>=3.9", "ruff>=0.5"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"

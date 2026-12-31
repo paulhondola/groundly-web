@@ -8,7 +8,7 @@
   "scripts": {
     "dev": "vp dev",
     "build": "vp build",
-    "build:test": "BASE_PATH=/groundly vp build && rm -rf build-sub && mv build build-sub && vp build",
+    "build:test": "BASE_PATH=/groundly-web vp build && rm -rf build-sub && mv build build-sub && vp build",
     "lint": "vp lint",
     "fmt": "vp fmt --write",
     "check": "svelte-kit sync && svelte-check --fail-on-warnings --tsconfig ./tsconfig.json && tsc -p src/service-worker/tsconfig.json --noEmit",

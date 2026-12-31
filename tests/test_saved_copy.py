@@ -44,7 +44,7 @@ async def visitor(open_page):
     return await open_page(service_workers="allow")
 
 
-@pytest.mark.parametrize(("folder", "prefix"), [("build", ""), ("build-sub", "/groundly")])
+@pytest.mark.parametrize(("folder", "prefix"), [("build", ""), ("build-sub", "/groundly-web")])
 async def test_every_page_opens_without_a_server(visitor, folder, prefix):
     with serve(WEBSITE / folder, prefix) as home:
         await visitor.goto(home)
@@ -94,7 +94,7 @@ async def copies_become(page, names):
 async def taken_over(page, name):
     """Waits until the worker of this build is in charge, not only downloading."""
     for _ in range(100):
-        if f"groundly-site-{name}" in await page.evaluate(TAKEN_OVER):
+        if f"groundly-web-{name}" in await page.evaluate(TAKEN_OVER):
             return
         await page.wait_for_timeout(100)
     pytest.fail(f"{name} did not take over")
@@ -133,10 +133,10 @@ async def test_a_new_build_replaces_the_copy(visitor, published):
         await visitor.goto(published.home)  # may still be the old one, and fetches the new one
         await taken_over(visitor, name)
         # The copy before stays for the pages that are still loading. Older ones go.
-        await copies_become(visitor, {"another-site", f"groundly-site-{name}", *before})
+        await copies_become(visitor, {"another-site", f"groundly-web-{name}", *before})
         await visitor.goto(published.home)
         assert f"_app/{name}/" in await visitor.content()
-        before = {f"groundly-site-{name}"}
+        before = {f"groundly-web-{name}"}
 
 
 async def test_a_page_still_loading_gets_the_files_of_its_build(visitor, published):

@@ -27,9 +27,9 @@ Then the student says "map my-course" to the agent. Once the map is stored, they
 
 ## Pages
 
-- [Study](https://paulhondola.github.io/groundly/): what Groundly does for a student, a practice question to try, and which data can leave the computer
-- [Research](https://paulhondola.github.io/groundly/research.html): how search works, what was measured and its limits, and which comparisons are still planned
-- [Engineering](https://paulhondola.github.io/groundly/engineering.html): the core, the services around it, the module rules and the technologies
+- [Study](https://paulhondola.github.io/groundly-web/): what Groundly does for a student, a practice question to try, and which data can leave the computer
+- [Research](https://paulhondola.github.io/groundly-web/research.html): how search works, what was measured and its limits, and which comparisons are still planned
+- [Engineering](https://paulhondola.github.io/groundly-web/engineering.html): the core, the services around it, the module rules and the technologies
 
 ## Source and design
 

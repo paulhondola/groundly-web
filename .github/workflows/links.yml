@@ -1,0 +1,21 @@
+name: links
+
+# llms.txt sends AI agents to documents in the groundly repository, which can move without notice.
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  documents:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    defaults:
+      run:
+        shell: bash # with pipefail, so a list with no links fails too
+    steps:
+      - uses: actions/checkout@v4
+      - run: grep -oE 'https://raw\.githubusercontent\.com/[^)]+' static/llms.txt | xargs -n1 curl -fsS -o /dev/null

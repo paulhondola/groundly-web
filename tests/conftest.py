@@ -35,7 +35,7 @@ def site():
 
 @pytest.fixture(scope="session")
 def subsite():
-    yield from _served("build-sub", "/groundly")
+    yield from _served("build-sub", "/groundly-web")
 
 
 @pytest.fixture
