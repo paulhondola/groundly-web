@@ -1,4 +1,4 @@
-/** Records the pinned scenes as they are drawn now, at the same sizes and moments: node recorded/update.js */
+/** Records the pinned scenes as they are drawn now, at the same sizes and moments: bun recorded/update.js */
 import { readFileSync, writeFileSync } from "node:fs";
 
 import { board } from "../src/lib/engineering/board.ts";

@@ -1,4 +1,4 @@
-import { expect, test } from "vite-plus/test";
+import { expect, test } from "bun:test";
 
 import recorded from "../../../recorded/research.json";
 import { traceScene } from "../../../recorded/trace.js";

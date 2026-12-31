@@ -6,26 +6,28 @@
     "#lib/*": "./src/lib/*"
   },
   "scripts": {
-    "dev": "vp dev",
-    "build": "vp build",
-    "build:test": "BASE_PATH=/groundly-web vp build && rm -rf build-sub && mv build build-sub && vp build",
-    "lint": "vp lint",
-    "fmt": "vp fmt --write",
-    "check": "svelte-kit sync && svelte-check --fail-on-warnings --tsconfig ./tsconfig.json && tsc -p src/service-worker/tsconfig.json --noEmit",
-    "test": "vp test"
+    "dev": "bun --bun vite dev",
+    "build": "bun --bun vite build",
+    "build:test": "BASE_PATH=/groundly-web bun run build && rm -rf build-sub && mv build build-sub && bun run build",
+    "lint": "bun lint --deny-warnings",
+    "format": "bun fmt",
+    "format:check": "bun fmt --check",
+    "typecheck": "bun --bun svelte-kit sync && bun --bun svelte-check --fail-on-warnings --tsconfig ./tsconfig.json && bun check -p src/service-worker/tsconfig.json && bun check -p tests/tsconfig.json",
+    "test": "bun test",
+    "test:browser": "bun --bun playwright test"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.5.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.12",
+    "@types/bun": "^1.5.0",
     "svelte": "^5.60.2",
     "svelte-check": "^4.7.8",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "npm:@voidzero-dev/vite-plus-core@^8.4.2000",
-    "vite-plus": "^1.10.0"
+    "vite": "^8.4.6"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "bun@1.5.0"
 }

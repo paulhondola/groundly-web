@@ -1,4 +1,4 @@
-import { expect, test } from "vite-plus/test";
+import { expect, test } from "bun:test";
 
 import { assign } from "./lanes.ts";
 import { isMastered, isRight, masteryLine, PAST, QUESTIONS, type Choice } from "./practice.ts";

@@ -1,6 +1,6 @@
 import { createRawSnippet } from "svelte";
 import { render } from "svelte/server";
-import { expect, test } from "vite-plus/test";
+import { expect, test } from "bun:test";
 
 import SitePage from "./SitePage.svelte";
 import Start from "./Start.svelte";
@@ -46,15 +46,15 @@ test.each(Object.keys(PAGES) as Current[])("the %s page has its links", (current
   });
   const expected = PAGES[current];
   const [brand, ...nav] = links(part(body, "header"));
-  expect([brand.href, brand.label]).toEqual(expected.brand);
+  expect([brand.href, brand.label]).toEqual<unknown>(expected.brand);
   expect(nav.map((a) => a.text)).toEqual(["Study", "Research", "Engineering", "Install", ""]);
-  expect(nav.slice(0, 3).map((a) => a.href)).toEqual(expected.nav);
+  expect(nav.slice(0, 3).map((a) => a.href)).toEqual<unknown>(expected.nav);
   expect(nav[3].href).toBe("#start");
   expect(nav[4].label).toBe("GitHub");
   expect(nav.map((a) => a.current)).toEqual(
     ["study", "research", "engineering", "", ""].map((id) => (id === current ? "page" : undefined)),
   );
-  expect(links(part(body, "footer")).map((a) => a.text)).toEqual(expected.footer);
+  expect(links(part(body, "footer")).map((a) => a.text)).toEqual<unknown>(expected.footer);
   for (const link of links(body).filter((a) => a.href.endsWith(".html")))
     expect(link.rel).toBe("external");
 
