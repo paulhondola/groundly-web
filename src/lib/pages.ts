@@ -2,7 +2,7 @@
    the tests can compare them. */
 
 /** Where the site is published, whatever address this copy is served from. */
-export const SITE = "https://paulhondola.github.io/groundly-web/";
+export const SITE = "https://groundly.study/";
 
 /** In the footer's order; the top bar places its own links. An address is relative, so it works under any folder. */
 export const PAGES = {

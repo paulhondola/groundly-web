@@ -10,7 +10,7 @@ import pytest
 
 from tests.conftest import WEBSITE
 
-SITE = "https://paulhondola.github.io/groundly-web/"
+SITE = "https://groundly.study/"
 PAGES = {"index.html": SITE} | {name: SITE + name for name in ("research.html", "engineering.html")}
 LOC = "{http://www.sitemaps.org/schemas/sitemap/0.9}loc"
 # On main, as raw text, so an agent gets the document and not GitHub's page around it.
