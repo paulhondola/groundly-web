@@ -1,17 +1,17 @@
-import { expect, test } from "vite-plus/test";
+import { expect, test } from "bun:test";
 
-import page from "../../routes/research/+page.svelte?raw";
 import * as results from "./results.ts";
 
-const components = import.meta.glob<string>("./**/*.svelte", {
-  query: "?raw",
-  import: "default",
-  eager: true,
-});
+const read = (file: string) => Bun.file(`${import.meta.dir}/${file}`).text();
+const components = await Promise.all(
+  [...new Bun.Glob("**/*.svelte").scanSync(import.meta.dir)].map(read),
+);
+const page = await read("../../routes/research/+page.svelte");
+const inShort = await read("sections/InShort.svelte");
 
 // The page shows the same words either way, so this looks at where they are written.
 test("sentences about the measurements are written beside their data, not in the markup", () => {
-  const markup = [page, ...Object.values(components)].join(" ").replace(/\s+/g, " ");
+  const markup = [page, ...components].join(" ").replace(/\s+/g, " ");
   const data = Object.values(results).filter((value) => typeof value === "string");
   for (const clause of [
     "two of them invented text",
@@ -29,9 +29,7 @@ test("sentences about the measurements are written beside their data, not in the
 });
 
 test("the short answer takes every number from the data", () => {
-  const short = /<section[^>]*id="short".*?<\/section>/s.exec(
-    components["./sections/InShort.svelte"],
-  )![0];
+  const short = /<section[^>]*id="short".*?<\/section>/s.exec(inShort)![0];
   const written = short.replace(/<[^>]*>|\{[^}]*\}/g, "");
   expect(written).toContain("was a tie");
   expect(written).not.toMatch(/\d/);

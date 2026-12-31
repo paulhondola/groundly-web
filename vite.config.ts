@@ -5,7 +5,7 @@ import adapter from "@sveltejs/adapter-static";
 import { sveltekit } from "@sveltejs/kit/vite";
 import tailwindcss from "@tailwindcss/vite";
 import type { PreprocessorGroup } from "svelte/compiler";
-import { defineConfig, loadEnv } from "vite-plus";
+import { defineConfig, loadEnv } from "vite";
 
 /** Reads the file that `<style src="./X.css">` names. Svelte ignores src, and scopes what this returns. */
 const styleFile: PreprocessorGroup = {
@@ -19,9 +19,6 @@ const styleFile: PreprocessorGroup = {
   },
 };
 
-/** Folders the site's own checks leave alone. */
-const NOT_THE_SITE = [".venv/**", "docs/**", "tests/**", ".github/**"];
-
 export default defineConfig(({ mode }) => ({
   plugins: [
     tailwindcss(),
@@ -31,24 +28,4 @@ export default defineConfig(({ mode }) => ({
       paths: { base: (loadEnv(mode, ".", "BASE_").BASE_PATH ?? "") as "" | `/${string}` },
     }),
   ],
-  test: { include: ["src/**/*.test.ts"] },
-  lint: {
-    plugins: ["import"],
-    rules: { "import/no-cycle": "error" },
-    ignorePatterns: [".svelte-kit/**", "build*/**", "static/**", ...NOT_THE_SITE],
-  },
-  fmt: {
-    printWidth: 100,
-    singleQuote: false,
-    semi: true,
-    trailingComma: "all",
-    ignorePatterns: [
-      ".svelte-kit/**",
-      "build*/**",
-      "static/**",
-      "recorded/*.json",
-      "pnpm-lock.yaml",
-      ...NOT_THE_SITE,
-    ],
-  },
 }));

@@ -24,7 +24,8 @@
   <div class="set">
     <div role="group" aria-label="Kind of mistake" id="faults">
       {#each MISTAKES as { name }, i (name)}
-        <button type="button" aria-pressed={i === chosen} onclick={() => (chosen = i)}>{name}</button
+        <button type="button" aria-pressed={i === chosen} onclick={() => (chosen = i)}
+          >{name}</button
         >
       {/each}
     </div>

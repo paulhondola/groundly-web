@@ -25,8 +25,8 @@
       <p class="mt-[22px]">
         You need a terminal, <a href="https://docs.astral.sh/uv/">uv</a>, which installs Python
         programs, and an AI agent such as Claude Code or Codex. The connect command shown is for
-        Claude Code. The first index downloads about 2.7 GB of models, and the first search another 2.3
-        GB.
+        Claude Code. The first index downloads about 2.7 GB of models, and the first search another
+        2.3 GB.
       </p>
     </div>
     <div>
@@ -37,8 +37,8 @@
         <code>_</code>, and <code>~/path/to/folder</code> is where its files are.
       </p>
       <p class="mt-[14px]">
-        Then, in your agent, say <code class="whitespace-nowrap">“map my-course”</code>. Once the map
-        is stored, ask for questions on a topic. Take the test at
+        Then, in your agent, say <code class="whitespace-nowrap">“map my-course”</code>. Once the
+        map is stored, ask for questions on a topic. Take the test at
         <code>http://127.0.0.1:8765/</code>, the address <code>groundly start</code> prints.
       </p>
       <p class="mt-[14px]">

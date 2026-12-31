@@ -42,7 +42,12 @@
     bind:clientWidth={null, (now) => now && (width = now)}
   >
     {#each dots as { cx, cy, on }, i (i)}
-      <circle {cx} {cy} r={gap * (on ? 0.52 : 0.3)} fill={on ? "var(--color-bright)" : "var(--color-quiet)"} />
+      <circle
+        {cx}
+        {cy}
+        r={gap * (on ? 0.52 : 0.3)}
+        fill={on ? "var(--color-bright)" : "var(--color-quiet)"}
+      />
     {/each}
     {#each arrows as [from, to], i (i)}
       <path
@@ -53,9 +58,16 @@
       /><path d="M{to - 8} {middle - 5}l8 5l-8 5z" fill="var(--color-quiet)" />
     {/each}
     {#each labels as [x, count, text] (text)}
-      <text {x} y={height - 28} text-anchor="middle" font-size="15" font-weight="600" fill="var(--color-ink)"
-        >{count}</text
-      ><text {x} y={height - 8} text-anchor="middle" font-size="13" fill="var(--color-mute)">{text}</text>
+      <text
+        {x}
+        y={height - 28}
+        text-anchor="middle"
+        font-size="15"
+        font-weight="600"
+        fill="var(--color-ink)">{count}</text
+      ><text {x} y={height - 8} text-anchor="middle" font-size="13" fill="var(--color-mute)"
+        >{text}</text
+      >
     {/each}
   </svg>
 </div>

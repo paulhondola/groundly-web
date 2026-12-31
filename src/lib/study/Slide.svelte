@@ -20,8 +20,8 @@
   <h3>Dynamic scheduling</h3>
   <p>
     <mark>When a thread finishes its chunk, it requests the next one.</mark> With
-    <b>schedule(dynamic, 4)</b> a chunk holds four iterations, so slow iterations no longer hold up
-    the whole loop.
+    <b>schedule(dynamic, 4)</b> a chunk holds four iterations, so slow iterations no longer hold up the
+    whole loop.
   </p>
   <svg
     id="lanes"

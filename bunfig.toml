@@ -1,0 +1,19 @@
+[install]
+minimumReleaseAge = 86400 # a day, in which a hijacked release is usually found and pulled
+
+[test]
+root = "src"
+preload = ["./tests/svelte.ts"]
+
+[fmt]
+printWidth = 100
+svelte = true
+ignorePatterns = ["/static/", "/recorded/*.json", "/docs/"]
+
+[lint]
+plugins = ["import"]
+ignorePatterns = ["/static/"]
+
+[lint.rules]
+"import/no-cycle" = "error"
+"no-empty-pattern" = "off" # Playwright wants `{}` from a fixture that uses no other

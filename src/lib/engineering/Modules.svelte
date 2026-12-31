@@ -42,8 +42,8 @@ layers = [
           <li><b>Domain</b><span>The rules, in plain Python</span></li>
         </ol>
         <p class="text-mute">
-          Each layer may use only the ones below it. The rules at the bottom know nothing
-          about FastAPI, SQLite or any model.
+          Each layer may use only the ones below it. The rules at the bottom know nothing about
+          FastAPI, SQLite or any model.
         </p>
       </div>
       <div>
@@ -52,10 +52,8 @@ layers = [
         <pre tabindex="0"><code>{CONTRACT}</code></pre>
         <p class="text-mute">
           One import in the wrong direction fails the build. Shortened from
-          <a
-            href="{SOURCE}pyproject.toml"
-            >pyproject.toml</a
-          >, where the rule also lists the modules built by then.
+          <a href="{SOURCE}pyproject.toml">pyproject.toml</a>, where the rule also lists the modules
+          built by then.
         </p>
       </div>
     </div>

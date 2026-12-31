@@ -81,8 +81,7 @@
       </div>
     </div>
     <p class="src">
-      {EXACT_ONLY_NOTE} The interval was worked out for this page by
-      resampling the recorded changes.
+      {EXACT_ONLY_NOTE} The interval was worked out for this page by resampling the recorded changes.
       <a href={SPLITTER.source.href}>{SPLITTER.source.label}</a>
     </p>
 
