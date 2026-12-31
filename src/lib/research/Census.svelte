@@ -30,7 +30,10 @@
         <circle cx={x} cy={y} r={R - 0.8} fill="none" stroke={GREY} stroke-width="1.6" />
       {:else}
         <circle cx={x} cy={y} r={R} fill={kind === "picture" ? "var(--color-bright)" : GREY} />
-        {#if kind === "mixed"}<path d="M{x} {y - R}a{R} {R} 0 0 0 0 {2 * R}z" fill="var(--color-bright)" />{/if}
+        {#if kind === "mixed"}<path
+            d="M{x} {y - R}a{R} {R} 0 0 0 0 {2 * R}z"
+            fill="var(--color-bright)"
+          />{/if}
       {/if}
     {/each}
   </svg>

@@ -70,7 +70,12 @@
     </div>
     <div id="pick" class="flex flex-wrap items-center gap-2" role="group" aria-label="Object">
       {#each Object.entries(OBJECTS) as [name, each] (name)}
-        <button type="button" class={BUTTON} aria-pressed={name === id} onclick={() => pickObject(name)}>
+        <button
+          type="button"
+          class={BUTTON}
+          aria-pressed={name === id}
+          onclick={() => pickObject(name)}
+        >
           {each.name}
         </button>
       {/each}
@@ -79,7 +84,12 @@
       <div class="mt-5 flex flex-wrap items-center gap-2" role="group" aria-labelledby="drawn">
         <span id="drawn" class="mr-1 text-[14px]/[1.2] text-mute">Agent drawn as</span>
         {#each AGENT_LIST as [kind, name] (kind)}
-          <button type="button" class={BUTTON} aria-pressed={kind === agent} onclick={() => pickAgent(kind)}>
+          <button
+            type="button"
+            class={BUTTON}
+            aria-pressed={kind === agent}
+            onclick={() => pickAgent(kind)}
+          >
             {name}
           </button>
         {/each}

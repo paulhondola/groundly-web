@@ -24,13 +24,17 @@
         <tr>
           <td>Read</td>
           <td data-l="Today">Docling with RapidOCR</td>
-          <td data-l="Against"><span><i class="planned">Planned</i> Granite-Docling, MinerU2.5</span></td>
+          <td data-l="Against"
+            ><span><i class="planned">Planned</i> Granite-Docling, MinerU2.5</span></td
+          >
           <td data-l="Runs again">Everything</td>
         </tr>
         <tr>
           <td>Split</td>
           <td data-l="Today">By structure</td>
-          <td data-l="Against"><span>Fixed size. <i class="planned">Planned</i> Where the topic changes</span></td>
+          <td data-l="Against"
+            ><span>Fixed size. <i class="planned">Planned</i> Where the topic changes</span></td
+          >
           <td data-l="Runs again">Splitting and indexing</td>
         </tr>
         <tr>
@@ -56,8 +60,7 @@
     </div>
     <p class="src">
       {TIMES_NOTE}
-      <a
-        href="{SOURCE}docs/superpowers/specs/2026-12-14-v2-phase-5-extension-proofs-design.md"
+      <a href="{SOURCE}docs/superpowers/specs/2026-12-14-v2-phase-5-extension-proofs-design.md"
         >Extension plan</a
       >
       &nbsp;

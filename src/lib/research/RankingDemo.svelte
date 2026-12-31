@@ -96,7 +96,12 @@
         <g data-page={page} onclick={() => (followed = page)}>
           <title>p. {page}, {TITLES[page]}: {places}</title>
           <path {d} fill="none" stroke="transparent" stroke-width="22" />
-          <path {d} fill="none" stroke={on ? "var(--color-bright)" : "var(--color-dim)"} stroke-width={on ? 3 : 2} />
+          <path
+            {d}
+            fill="none"
+            stroke={on ? "var(--color-bright)" : "var(--color-dim)"}
+            stroke-width={on ? 3 : 2}
+          />
           {#each points as [px, py], i (i)}
             <circle
               cx={px}

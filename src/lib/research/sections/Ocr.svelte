@@ -43,7 +43,8 @@
         </tr>
         <tr>
           <td>
-            <a href="https://huggingface.co/ibm-granite/granite-docling-258M">Granite-Docling</a> <i class="planned">Planned</i>
+            <a href="https://huggingface.co/ibm-granite/granite-docling-258M">Granite-Docling</a>
+            <i class="planned">Planned</i>
           </td>
           <td data-l="Reads by">
             One compact vision-language model turns the page image straight into structured text.
@@ -51,7 +52,10 @@
           <td data-l="Size">258 million parameters</td>
         </tr>
         <tr>
-          <td><a href="https://arxiv.org/abs/2509.22186">MinerU2.5</a> <i class="planned">Planned</i></td>
+          <td
+            ><a href="https://arxiv.org/abs/2509.22186">MinerU2.5</a>
+            <i class="planned">Planned</i></td
+          >
           <td data-l="Reads by">
             A vision-language model maps the layout on a small copy, then reads each region at full
             resolution.
@@ -77,8 +81,7 @@
     </div>
     <p class="src">
       These rules were written down before the full comparison.
-      <a
-        href="{SOURCE}docs/superpowers/specs/2026-11-25-ocr-reader-interface-design.md"
+      <a href="{SOURCE}docs/superpowers/specs/2026-11-25-ocr-reader-interface-design.md"
         >OCR benchmark design</a
       >
       &nbsp;

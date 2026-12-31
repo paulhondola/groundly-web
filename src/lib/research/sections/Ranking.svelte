@@ -56,8 +56,8 @@
         <div>
           <h3>Combine</h3>
           <p>
-            The three scores are on different scales, so they’re never added. Only the places
-            count, and every list has the same say.
+            The three scores are on different scales, so they’re never added. Only the places count,
+            and every list has the same say.
           </p>
         </div>
         <div
@@ -88,25 +88,16 @@
     <p class="small mt-[14px] text-mute">
       The passage, its scores and its places are invented. The formulas, constants and list sizes
       are Groundly’s own.
-      <a
-        href="{SOURCE}services/rag/src/groundly_rag/channels.py"
-        >Search code</a
-      >
+      <a href="{SOURCE}services/rag/src/groundly_rag/channels.py">Search code</a>
       &nbsp;
-      <a
-        href="{SOURCE}services/rag/src/groundly_rag/retrieval.py"
-        >Combining and reranking code</a
-      >
+      <a href="{SOURCE}services/rag/src/groundly_rag/retrieval.py">Combining and reranking code</a>
     </p>
     <h3 class="sub">What if one search were missing?</h3>
     <p class="text-mute">Turn searches on and off and watch where page 35 lands among six pages.</p>
     <RankingDemo />
     <p class="small mt-[14px] text-mute">
       Invented passages, ranks and reranker scores, for illustration.
-      <a
-        href="{SOURCE}services/rag/src/groundly_rag/retrieval.py"
-        >Read the ranking code</a
-      >
+      <a href="{SOURCE}services/rag/src/groundly_rag/retrieval.py">Read the ranking code</a>
     </p>
   </div>
 </section>

@@ -25,7 +25,9 @@
         <div class="slots" aria-hidden="true">
           <i></i><i></i><i class="t">✓</i><i></i><i></i><i></i><i></i><i></i>
         </div>
-        <p>The right page is somewhere in the first eight results, so this query counts as a hit.</p>
+        <p>
+          The right page is somewhere in the first eight results, so this query counts as a hit.
+        </p>
       </div>
       <div>
         <h3>MRR: how high was it?</h3>
@@ -33,8 +35,8 @@
           <i>1</i><i>½</i><i class="t">⅓</i><i>¼</i><i>⅕</i><i>⅙</i><i>⅐</i><i>⅛</i>
         </div>
         <p>
-          Third place earns 1/3. MRR is the average over all {QUERIES} queries, so 1.0 would mean
-          always first. For MRR, a neighbouring page counts too.
+          Third place earns 1/3. MRR is the average over all {QUERIES} queries, so 1.0 would mean always
+          first. For MRR, a neighbouring page counts too.
         </p>
       </div>
     </div>
@@ -49,10 +51,7 @@
       &nbsp;
       <a href={SOURCES.phase5a.href}>{SOURCES.phase5a.label}</a>
       &nbsp;
-      <a
-        href="{SOURCE}docs/v2/baseline.md"
-        >Version 1 baseline and commands</a
-      >
+      <a href="{SOURCE}docs/v2/baseline.md">Version 1 baseline and commands</a>
     </p>
     <!-- The paper goes here. Fill in the title, authors, one line on what it shows and the link, then remove "hidden". -->
     <aside id="paper" hidden>

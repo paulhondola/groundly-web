@@ -147,9 +147,7 @@
           <tr>
             <td>Search and models</td>
             <td data-l="Built with">BGE-M3, BGE reranker, MLX, PyTorch</td>
-            <td data-l="Does">
-              Meaning, weighted terms and reranking on the student’s machine
-            </td>
+            <td data-l="Does"> Meaning, weighted terms and reranking on the student’s machine </td>
           </tr>
           <tr>
             <td>Reading files</td>
@@ -178,13 +176,9 @@
         </tbody>
       </table>
       <p class="src">
-        <a
-          href="{SOURCE}docs/v2/architecture-map.md"
-          >Architecture map</a
-        >
+        <a href="{SOURCE}docs/v2/architecture-map.md">Architecture map</a>
         &nbsp;
-        <a
-          href="{SOURCE}docs/superpowers/specs/2026-12-09-v2-architecture-design.md"
+        <a href="{SOURCE}docs/superpowers/specs/2026-12-09-v2-architecture-design.md"
           >Decisions and reasons</a
         >
       </p>
@@ -196,13 +190,14 @@
       <h2>Designed and built by Paul Hondola.</h2>
       <div>
         <p class="lead mt-0">
-          Groundly is his bachelor thesis in Computers and Information Technology at
-          Universitatea Politehnica Timișoara. He designed the core, the services around it and
-          the study page.
+          Groundly is his bachelor thesis in Computers and Information Technology at Universitatea
+          Politehnica Timișoara. He designed the core, the services around it and the study page.
         </p>
         <div class="row mt-[26px]">
-          <a class="btn solid" href="https://www.linkedin.com/in/paulhondola/">LinkedIn</a
-          ><a class="btn" href="https://github.com/paulhondola">GitHub</a>
+          <a class="btn solid" href="https://www.linkedin.com/in/paulhondola/">LinkedIn</a><a
+            class="btn"
+            href="https://github.com/paulhondola">GitHub</a
+          >
         </div>
       </div>
     </div>

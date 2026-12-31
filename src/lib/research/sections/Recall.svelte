@@ -39,8 +39,7 @@
     <p class="src">
       <a href="https://arxiv.org/abs/2605.15156">MeMo: Memory as a Model</a>, Quek et al., 2026
       &nbsp;
-      <a
-        href="{SOURCE}docs/superpowers/specs/2026-12-09-v2-architecture-design.md"
+      <a href="{SOURCE}docs/superpowers/specs/2026-12-09-v2-architecture-design.md"
         >Where it fits in Groundly</a
       >
     </p>

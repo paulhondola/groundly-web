@@ -37,7 +37,8 @@
 
       function paint() {
         if (gone) return;
-        const scrolled = -section.getBoundingClientRect().top / (section.offsetHeight - innerHeight);
+        const scrolled =
+          -section.getBoundingClientRect().top / (section.offsetHeight - innerHeight);
         // The media query below decides whether the scene is pinned; asking the pin keeps it the only one.
         const pinned = getComputedStyle(pin).position === "sticky";
         const t = pinned ? clamp(scrolled) : scene.still;

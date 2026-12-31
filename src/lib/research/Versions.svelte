@@ -28,7 +28,8 @@
           ><b>{hits} of {QUERIES}</b></td
         >
         <td class="mrr" data-l="MRR" role="cell"
-          ><span aria-hidden="true"><i style="left: {((mrr - LOW) / (HIGH - LOW)) * 100}%"></i></span
+          ><span aria-hidden="true"
+            ><i style="left: {((mrr - LOW) / (HIGH - LOW)) * 100}%"></i></span
           ><b>{mrr.toFixed(3)}</b></td
         >
         <td data-l="Median search" role="cell">{ms} ms</td>

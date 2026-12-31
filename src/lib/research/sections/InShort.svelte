@@ -28,8 +28,10 @@
       <h3>So far</h3>
       <ul>
         <li>
-          <a href="#results">The reranker</a> moved the right page higher: MRR, which rises as it or a neighbour
-          nears first place, went from {unranked.mrr.toFixed(3)} to {before.mrr.toFixed(3)}.
+          <a href="#results">The reranker</a> moved the right page higher: MRR, which rises as it or
+          a neighbour nears first place, went from {unranked.mrr.toFixed(3)} to {before.mrr.toFixed(
+            3,
+          )}.
         </li>
         <li>
           Splitting by structure <a href="#compare">was a tie</a>: MRR {before.mrr.toFixed(3)} before,
@@ -50,8 +52,8 @@
       <h3>Still open</h3>
       <p>
         The question itself. <a href="#ocr">Two more OCR engines</a> and
-        <a href="#ranking">a second way to combine rankings</a> are planned, so what they change
-        hasn’t been counted.
+        <a href="#ranking">a second way to combine rankings</a> are planned, so what they change hasn’t
+        been counted.
       </p>
     </div>
   </div>
