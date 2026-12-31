@@ -7,7 +7,7 @@ import re
 import pytest
 from playwright.async_api import expect
 
-from tests.web.conftest import WEBSITE
+from tests.conftest import WEBSITE
 
 PAGES = {
     "index.html": "Pick up where",

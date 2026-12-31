@@ -8,7 +8,7 @@ from xml.etree import ElementTree
 
 import pytest
 
-from tests.web.conftest import WEBSITE
+from tests.conftest import WEBSITE
 
 SITE = "https://paulhondola.github.io/groundly/"
 PAGES = {"index.html": SITE} | {name: SITE + name for name in ("research.html", "engineering.html")}

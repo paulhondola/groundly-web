@@ -8,10 +8,10 @@ from types import SimpleNamespace
 import pytest
 from playwright.async_api import expect
 
-from tests.web.conftest import WEBSITE
-from tests.web.scenes import DRAWN
-from tests.web.serve import serve
-from tests.web.test_arrival import ARRIVED, RECORDER, apart, first, follow, last
+from tests.conftest import WEBSITE
+from tests.scenes import DRAWN
+from tests.serve import serve
+from tests.test_arrival import ARRIVED, RECORDER, apart, first, follow, last
 
 # Waits until the worker answers for the page, and returns the names of its copies.
 IN_CHARGE = """async () => {

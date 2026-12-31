@@ -2,6 +2,9 @@
 @layer theme, base, components, utilities;
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities);
+/* Tailwind reads every file in the project for class names, and these are not the site. */
+@source not "../docs";
+@source not "../tests";
 
 /* static: components read these variables where Tailwind can't see it */
 @theme static {

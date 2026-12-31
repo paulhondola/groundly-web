@@ -19,6 +19,9 @@ const styleFile: PreprocessorGroup = {
   },
 };
 
+/** Folders the site's own checks leave alone. */
+const NOT_THE_SITE = [".venv/**", "docs/**", "tests/**", ".github/**"];
+
 export default defineConfig(({ mode }) => ({
   plugins: [
     tailwindcss(),
@@ -31,7 +34,7 @@ export default defineConfig(({ mode }) => ({
   lint: {
     plugins: ["import"],
     rules: { "import/no-cycle": "error" },
-    ignorePatterns: [".svelte-kit/**", "build*/**", "static/**"],
+    ignorePatterns: [".svelte-kit/**", "build*/**", "static/**", ...NOT_THE_SITE],
   },
   fmt: {
     printWidth: 100,
@@ -44,6 +47,7 @@ export default defineConfig(({ mode }) => ({
       "static/**",
       "recorded/*.json",
       "pnpm-lock.yaml",
+      ...NOT_THE_SITE,
     ],
   },
 }));

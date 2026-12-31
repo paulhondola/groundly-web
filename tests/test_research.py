@@ -6,12 +6,10 @@ from pathlib import Path
 import pytest
 from playwright.async_api import expect
 
-from tests.web.scenes import lines_while_scrolling
-from tests.web.test_study import COMMANDS, tab_to
+from tests.scenes import lines_while_scrolling
+from tests.test_study import COMMANDS, tab_to
 
-RECORDED = json.loads(
-    (Path(__file__).parents[2] / "web" / "recorded" / "research.json").read_text("utf-8")
-)
+RECORDED = json.loads((Path(__file__).parents[1] / "recorded" / "research.json").read_text("utf-8"))
 LINES = [line for _, line in RECORDED["pipeline"]["beats"]]
 SEARCHES = ["Keywords (BM25)", "Meaning (dense)", "Weighted terms (sparse)"]
 

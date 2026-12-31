@@ -5,7 +5,7 @@ from math import dist
 import pytest
 from playwright.async_api import expect
 
-from tests.web.scenes import DRAWN
+from tests.scenes import DRAWN
 
 STORY = ".story canvas"
 # Notes what the page's first story draws: its first and its latest picture, as the middle of each dot
